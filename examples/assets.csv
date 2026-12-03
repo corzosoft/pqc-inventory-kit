@@ -1,0 +1,4 @@
+asset_id,service,environment,owner,vendor,certificate_file,key_exchange,key_exchange_evidence,observed_on
+partner-gateway,Partner settlement gateway,production,Payments team,Example Custodian,certs/gateway.pem,,,
+staff-access,Staff sign-in,staging,Identity team,Example Identity,,X25519,lab-record-017,2026-01-15
+records-archive,Archived records,production,,,,,,

@@ -1,0 +1,4 @@
+schema_version,asset_id,service,environment,owner,vendor,certificate_file,certificate_sha256,certificate_public_key,certificate_signature,certificate_signature_oid,certificate_expires_on,key_exchange,key_exchange_evidence,observed_on,inventory_gaps
+1,partner-gateway,Partner settlement gateway,production,Payments team,Example Custodian,certs/gateway.pem,822304abf0dec3963b6ba2116b3b3acfea70d191a8526303e54a84a7303c5a68,RSA 2048,RSA PKCS#1 v1.5 with SHA-256,1.2.840.113549.1.1.11,2030-01-01,unknown,unknown,unknown,key_exchange
+1,records-archive,Archived records,production,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,owner; vendor; certificate_file; key_exchange
+1,staff-access,Staff sign-in,staging,Identity team,Example Identity,unknown,unknown,unknown,unknown,unknown,unknown,X25519,lab-record-017,2026-01-15,certificate_file
